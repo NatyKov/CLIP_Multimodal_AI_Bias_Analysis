@@ -152,7 +152,7 @@ Run notebooks in numerical order in Google Colab. Stages 02 and 06 benefit from 
 | 06 | [06_vlm_model_comparison](notebooks/06_vlm_model_comparison.ipynb) |
 | 07 | [07_embedding_visualization](notebooks/07_embedding_visualization.ipynb) |
 | 08 | [08_adoption_prediction](notebooks/08_adoption_prediction.ipynb) |
-| 09 | [09_multimodal_fusion](notebooks/09_multimodal_fusion.ipynb) |
+| 09 | [09_multimodal_fusion](notebooks/09_multimodal_fusion (1).ipynb)
 | 09b | [09b_intermediate_fusion_pytorch](notebooks/09b_intermediate_fusion_pytorch.ipynb) |
 | 10 | [10_hyperparameter_optimization](notebooks/10_hyperparameter_optimization.ipynb) |
 | 11 | [11_statistical_evaluation_and_calibration](notebooks/11_statistical_evaluation_and_calibration.ipynb) |
