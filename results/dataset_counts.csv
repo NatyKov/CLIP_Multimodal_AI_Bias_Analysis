@@ -1,0 +1,4 @@
+split,dogs,images
+test,2100,7045
+train,6511,24411
+validation,1621,6124
